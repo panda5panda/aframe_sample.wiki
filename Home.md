@@ -5,7 +5,9 @@ https://c-geru.com/as_blind_side/2016/07/a-frame02.html
 ちょっと細かい説明してるやつ
 https://qiita.com/rootx/items/cba61f1f725bd0090307
 
-
+### scene
+グローバルルートオブジェクト
+canvasもここに
 
 ### assets
 プリロード要素を定義する。
