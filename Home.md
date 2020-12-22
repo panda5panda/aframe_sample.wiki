@@ -5,6 +5,8 @@ https://c-geru.com/as_blind_side/2016/07/a-frame02.html
 ちょっと細かい説明してるやつ
 https://qiita.com/rootx/items/cba61f1f725bd0090307
 
+
+
 ### assets
 プリロード要素を定義する。
 
@@ -13,6 +15,14 @@ https://qiita.com/rootx/items/cba61f1f725bd0090307
 複数のコンポーネントを持つことができる。
 
 オブジェクトの位置、回転、スケールなどを定義するタグ
+タグ自体にコンポーネントを挿入するイメージ。
+
+<a-entity>これ自体に動きや形などはなく、なにもない
+
+<a-entity geometry="primitive: box" material="color: red">
+形状を変えるgeommetryとmaterialコンポーネントをつけるとこんな感じ
+https://taigayonemoto.hateblo.jp/entry/entity-property
+
 
 ### sky
 シーンの背景
