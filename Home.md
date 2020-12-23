@@ -79,6 +79,14 @@ primitive -> 形状
 translate -> 形状に対する変換
 https://aframe.io/docs/0.2.0/components/geometry.html
 
+### material
+外見を定義する
+色とか
+
+### scale
+エンティティの拡大縮小を行う。
+
+
 
 ## パーティクルコンポーネント
 これで何かを降らせることができる
