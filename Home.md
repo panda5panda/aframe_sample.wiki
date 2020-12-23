@@ -48,6 +48,32 @@ idを定義した<a-mixin>を<a-assets>に記述するとそのidを使ってオ
 </a-scene>
 ```
 
+## 属性
+### background
+背景色
+
+## コンポーネント
+### cursor
+どこがクリックされたかを検知する。
+カーソルの近くにあるentityのdomクリックイベントを発火させたりする。
+https://aframe.io/docs/1.1.0/components/cursor.html
+
+rayOrigin: mouse;
+はポインタを表示するか
+
+fuse: true
+指定時間entityを注視するとカーソルがentityのクリックイベントを発火する。
+https://riptutorial.com/ja/aframe/example/31210/%E3%83%92%E3%83%A5%E3%83%BC%E3%82%BA%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E3%82%AB%E3%83%BC%E3%82%BD%E3%83%AB
+
+### raycaster
+一定間隔での交差テストを行う。
+交差時はentityのイベントを発火する。
+
+交差検知対象はobjects: xxxでセレクタを指定する。
+https://aframe.io/docs/1.1.0/components/raycaster.html#example
+
+
+
 
 ## パーティクルコンポーネント
 これで何かを降らせることができる
