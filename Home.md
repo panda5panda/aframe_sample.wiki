@@ -94,3 +94,12 @@ https://www.npmjs.com/package/aframe-particle-system-component
 
 パーティクルコンポーネントをまとめてる記事
 https://qiita.com/matsukatsu/items/adec590eddad5510c196
+
+
+
+## tag
+### a-video
+ビデオの挿入
+
+chromeでmp4再生しようとしたらエラーでた。
+WebGL: INVALID_VALUE: tex(Sub)Image2D: video visible size is empty
