@@ -72,7 +72,12 @@ https://riptutorial.com/ja/aframe/example/31210/%E3%83%92%E3%83%A5%E3%83%BC%E3%8
 交差検知対象はobjects: xxxでセレクタを指定する。
 https://aframe.io/docs/1.1.0/components/raycaster.html#example
 
+### geometry
+形状を指定する
 
+primitive -> 形状  
+translate -> 形状に対する変換
+https://aframe.io/docs/0.2.0/components/geometry.html
 
 
 ## パーティクルコンポーネント
